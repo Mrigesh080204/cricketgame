@@ -1,0 +1,35 @@
+body {
+    text-align: center;
+    background-image: url(https://thf.bing.com/th/id/OIP.MCJ1TSn4gATMXPguvxTrhQHaEo?w=289&h=180&c=7&r=0&o=7&cb=thfc1&dpr=1.3&pid=1.7&rm=3);
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+  }
+  
+  .button {
+    height: 100px;
+    width: 100px;
+    border: 3px dotted black;
+    margin: 10px;
+    background-color: rgb(164, 212, 130);
+    border-radius: 50px;
+    cursor: pointer;
+  }
+  
+  .choice-image {
+    height: 75px;
+  }
+
+  #reset {
+    height: 60px;
+    width: 60px;
+    border: 5px double yellowgreen;
+    transition: transform 0.5s ;
+    
+  }
+  
+  #reset:hover {
+    background-color: yellowgreen;
+    transform: scale(1.2); /* rotate right + slight zoom */
+  }
+  
