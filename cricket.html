@@ -41,12 +41,12 @@
   ">Reset</button>
 
   <script>
-    let scoreStr = localStorage.getItem('Score');
+    let scoreStr = localStorage.getItem('Score'); // to get the updated score from local storage
     let score;
     resetScore(scoreStr);
 
     function resetScore(scoreStr) {
-      score = scoreStr ? JSON.parse(scoreStr) : {
+      score = scoreStr ? JSON.parse(scoreStr) : { //TERNARY OPERATOR USED If (scoreStr) is true and contain some values, then scoreStr is parsed and displayed; If not true the all the score are set to win:0,lost:0,tie:0
         win: 0,
         lost: 0,
         tie: 0,
